@@ -5,10 +5,18 @@
    Los de abajo son de ejemplo.
    ========================================================== */
 const REGALOS = [
-  { nombre: 'Luna de miel',       precio: '$ 150.000', imagen: '', url: '' },
-  { nombre: 'Juego de copas',     precio: '$ 45.000',  imagen: '', url: '' },
-  { nombre: 'Cafetera',           precio: '$ 120.000', imagen: '', url: '' },
-  { nombre: 'Ropa de cama',       precio: '$ 80.000',  imagen: '', url: '' },
-  { nombre: 'Para nuestro hogar', precio: '$ 100.000', imagen: '', url: '' },
-  { nombre: 'Cena romántica',     precio: '$ 60.000',  imagen: '', url: '' }
+  { nombre: 'Set de Tazas',       precio:'$35.000', imagen: '', url: '' },
+  { nombre: 'Juego de copas',     precio: '$60.000',  imagen: '', url: '' },
+  { nombre: 'Set de fuentes de horno',   precio: '$95.000',  imagen: '', url: '' },
+  { nombre: 'Tabla grande de asado',   precio: '$100.000',  imagen: '', url: '' },
+  { nombre: 'Juego de cubiertos para 12 personas',   precio: '$180.000',  imagen: '', url: '' },
+  { nombre: 'Máquina de soda',   precio: '$200.000',  imagen: '', url: '' },
+  { nombre: 'Parrilla portátil',   precio: '$250.000',  imagen: '', url: '' },
+  { nombre: 'Horno eléctrico',   precio: '$280.000',  imagen: '', url: '' },
+  { nombre: 'Juego de vajilla',   precio: '$300.000',  imagen: '', url: '' },
+  { nombre: 'Mesa ratona',        precio: '$450.000', imagen: '', url: '' },
+  { nombre: 'Mesa de exterior',   precio: '$600.000',  imagen: '', url: '' },
+  { nombre: 'Sillón',             precio: '$900.000', imagen: '', url: '' },
+  { nombre: 'Juego de sillones de jardín',   precio: '$950.000',  imagen: '', url: '' },
+  { nombre: 'Pasajes para luna de miel',       precio: '$1.500.000',  imagen: '', url: '' },
 ];
