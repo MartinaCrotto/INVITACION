@@ -327,7 +327,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .btn--borde-verde { background: transparent; color: var(--verde); border-color: var(--verde); }
 
 /* ---------- CONFIRMACIÓN (frame "6": 1080 × 552) ---------- */
-.confirmar { padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(0rem, 0vw, 0px); }
+.confirmar { padding: clamp(3rem, 8.425vw, 91px) 1rem clamp(3rem, 8.425vw, 91px); }
 .confirmar__titulo {
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
@@ -338,29 +338,28 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 
 /* ---------- DRESS CODE ---------- */
-.dresscode { padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(2.5rem, 8.425vw, 91px); }
+.dresscode { padding: clamp(2.5rem, 6vw, 65px) 1rem clamp(3rem, 8.425vw, 91px); }
 .dresscode__titulo {
-  margin-top: clamp(1rem, 2.772vw, 29.94px);
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
 }
 .dresscode__texto { margin-top: clamp(1rem, 2.772vw, 29.94px); }
 
 /* ---------- CANCIONES ---------- */
-.canciones { padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(2.5rem, 8.425vw, 91px); }
+.canciones { padding: clamp(3rem, 8.425vw, 91px) 1.5rem; }
 .canciones__titulo {
-  max-width: 12em;                               /* parte el título en 2 renglones */
+  max-width: 11em;
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1.15; text-transform: uppercase;
 }
 .canciones__texto {
-  max-width: 13.25em;
+  max-width: 14em;
   margin-top: clamp(1rem, 2.685vw, 29px);
 }
-.canciones .btn { margin-top: clamp(1rem, 2.517vw, 27.2px); }
+.canciones .btn { margin-top: clamp(1.25rem, 2.517vw, 27.2px); }
 
 /* ---------- INFO ÚTIL (frame "7": 1080 × 463) ---------- */
-.info { padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(2.5rem, 8.425vw, 91px); }
+.info { padding: clamp(3rem, 8.425vw, 91px) 1rem clamp(3rem, 8.425vw, 91px); }
 .info__titulo {
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
@@ -373,7 +372,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .cierre__gracias { font-size: var(--fs-boton); line-height: 1.16; }        /* 25 px */
 .cierre__marca {
   margin-top: clamp(.5rem, 1vw, 10px);
-  font-family: var(--f-titulo); font-size: var(--fs-titulo * 0.40);               /* 40 px */
+  font-family: var(--f-titulo); font-size: calc(var(--fs-titulo) * .7);
   line-height: 1; text-transform: uppercase;
 }
 .cierre__amp { font: 500 var(--fs-boton) / 1 var(--f-texto); margin-inline: .46em; }  /* "&" Medium 25 px */
