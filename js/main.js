@@ -110,7 +110,22 @@
       if (focoPrevio && focoPrevio.focus) focoPrevio.focus();
     };
 
-    abrirBtn.addEventListener('click', abrir);
+        abrirBtn.addEventListener('click', () => {
+      const elegido = document.getElementById('banco-elegido');
+      if (elegido) elegido.hidden = true;   // desde el botón normal, sin regalo elegido
+      abrir();
+    });
+
+    // Para que las tarjetas de regalos puedan abrir el overlay
+    window.abrirBancoConRegalo = (texto) => {
+      const elegido = document.getElementById('banco-elegido');
+      if (elegido) {
+        elegido.textContent = `Elegiste: ${texto}`;
+        elegido.hidden = false;
+      }
+      abrir();
+    };
+
     overlay.querySelector('.banco__cerrar').addEventListener('click', cerrar);
     overlay.addEventListener('click', (e) => { if (e.target === overlay) cerrar(); }); // clic afuera
 
@@ -163,8 +178,11 @@
       return n;
     };
     (typeof REGALOS !== 'undefined' ? REGALOS : []).forEach((g) => {
-      const tarjeta = el(g.url ? 'a' : 'div', 'regalo');
-      if (g.url) { tarjeta.href = g.url; tarjeta.target = '_blank'; tarjeta.rel = 'noopener'; }
+            const tarjeta = el('button', 'regalo');
+      tarjeta.type = 'button';
+      tarjeta.addEventListener('click', () => {
+        window.abrirBancoConRegalo(`${g.nombre} · ${g.precio}`);
+      });
 
       const foto = el('div', 'regalo__foto');
       if (g.imagen) {

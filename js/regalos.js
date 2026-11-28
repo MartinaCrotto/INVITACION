@@ -9,7 +9,7 @@ const REGALOS = [
   { nombre: 'Máquina de soda',   precio: '$106.000',  imagen:'assets/soda.png'},
   { nombre: 'Mesa de luz',       precio: '$157.000',  imagen:'assets/mesita.png'},
   { nombre: 'Set de Tazas',       precio:'$160.000', imagen:'assets/tazas.png'},
-  { nombre: 'Juego de cubiertos para 12 personas',   precio: '$182.000',  imagen:'assets/cubiertos.png'},
+  { nombre: 'Juego de cubiertos x12',   precio: '$182.000',  imagen:'assets/cubiertos.png'},
   { nombre: 'Cafetera',       precio:'$193.000', imagen:'assets/cafetera.png'},
   { nombre: 'Horno eléctrico',   precio: '$230.000',  imagen:'assets/hornito.png'},
   { nombre: 'Juego de copas',     precio: '$250.000',  imagen:'assets/copas2.png'},
@@ -22,5 +22,5 @@ const REGALOS = [
   { nombre: 'Mesa de exterior',   precio: '$600.000',  imagen:'assets/exterior.png'},
   { nombre: 'Parrilla portátil',   precio: '$917.000',  imagen:'assets/parrilla2.png'},
   { nombre: 'Sillón',             precio: '$1.000.000', imagen:'assets/sillon.png'},
-  { nombre: 'Pasaje aereo',       precio: '$1.500.000',  imagen:'assets/aereos.png'},
+  { nombre: 'Pasaje aéreo',       precio: '$1.500.000',  imagen:'assets/aereos.png'},
 ];
