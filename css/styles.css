@@ -182,10 +182,10 @@ h1, h2, p { margin: 0; font-weight: 400; }
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
 }
-.caja__fecha { margin-top: clamp(1rem, 6vw, 65px); }
-.caja__hora  { margin-top: clamp(1rem, 2.5vw, 27px); font-size: calc(var(--fs-hora) * 0.90); line-height: 1; }
+.caja__fecha { margin-top: clamp(1rem, 5vw, 50px); }
+.caja__hora  { margin-top: clamp(2px, .7vw, 7px); font-size: calc(var(--fs-hora) * 0.60); line-height: 1; }
 .caja__lugar { margin-top: clamp(0px, .515vw, 5.56px); max-width: 7.5em; text-wrap: balance; }
-.caja .btn   { margin-top: clamp(1rem, 6vw, 65px); }
+.caja .btn   { margin-top: clamp(1rem, 5vw, 50px); }
 
 
 /* ---------- BOTONES: variantes nuevas ---------- */
