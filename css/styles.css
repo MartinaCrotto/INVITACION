@@ -327,7 +327,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .btn--borde-verde { background: transparent; color: var(--verde); border-color: var(--verde); }
 
 /* ---------- CONFIRMACIÓN (frame "6": 1080 × 552) ---------- */
-.confirmar { padding: clamp(3rem, 12.448vw, 134.44px) 1rem clamp(3rem, 12.912vw, 139.45px); }
+.confirmar { padding: clamp(3rem, 12.448vw, 134.44px) 1rem clamp(1.5rem, 5vw, 54px); }
 .confirmar__titulo {
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
@@ -336,8 +336,19 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .confirmar__texto { margin-top: clamp(1rem, 3.526vw, 38.08px); }
 .confirmar .btn   { margin-top: clamp(1rem, 3.276vw, 35.38px); }
 
+
+/* ---------- DRESS CODE ---------- */
+.dresscode { padding: clamp(1.5rem, 5vw, 54px) 1rem clamp(1.5rem, 5vw, 54px); }
+.dresscode__titulo {
+  margin-top: clamp(1rem, 2.772vw, 29.94px);
+  font-family: var(--f-titulo); font-size: var(--fs-titulo);
+  line-height: 1; text-transform: uppercase;
+}
+.dresscode__texto { margin-top: clamp(1rem, 2.772vw, 29.94px); }
+
+
 /* ---------- INFO ÚTIL (frame "7": 1080 × 463) ---------- */
-.info { padding: clamp(3rem, 10.89vw, 117.62px) 1rem clamp(3rem, 11.442vw, 123.6px); }
+.info { padding: clamp(1.5rem, 5vw, 54px) 1rem clamp(3rem, 11.442vw, 123.6px); }
 .info__titulo {
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
@@ -346,11 +357,11 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .info .btn   { margin-top: clamp(1rem, 2.52vw, 27.21px); }
 
 /* ---------- CIERRE (frame "8": 1080 × 230) ---------- */
-.cierre { padding: clamp(2.5rem, 7.176vw, 77.5px) 1rem clamp(2.5rem, 6.657vw, 71.9px); }
+.cierre { padding: clamp(1.5rem, 4vw, 43px) 1rem clamp(1.5rem, 3.7vw, 40px); }
 .cierre__gracias { font-size: var(--fs-boton); line-height: 1.16; }        /* 25 px */
 .cierre__marca {
-  margin-top: clamp(.5rem, 1.074vw, 11.6px);
-  font-family: var(--f-titulo); font-size: var(--fs-titulo);               /* 40 px */
+  margin-top: clamp(.5rem, 1vw, 10px);
+  font-family: var(--f-titulo); font-size: var(--fs-titulo * 0.40);               /* 40 px */
   line-height: 1; text-transform: uppercase;
 }
 .cierre__amp { font: 500 var(--fs-boton) / 1 var(--f-texto); margin-inline: .46em; }  /* "&" Medium 25 px */
