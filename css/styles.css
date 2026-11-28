@@ -167,7 +167,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 /* ---------- CEREMONIA & FIESTA (frame "4": 1080 × 1130) ---------- */
 .ceremonia {
-  padding: clamp(2.5rem, 16.39vw, 177px) 1rem;
+  padding: clamp(5rem, 10vw, 150px) 1rem;
 }
 .caja {
   display: flex;
@@ -195,7 +195,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 /* ---------- REGALOS (frame "5": 1080 × 494) ---------- */
 .regalos {
-  padding: clamp(3rem, 10.89vw, 117.62px) 1rem clamp(2.5rem, 8.425vw, 91px);
+  padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(2.5rem, 8.425vw, 91px);
 }
 .regalos__titulo {                       /* REGALOS: 40 px */
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
@@ -327,7 +327,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .btn--borde-verde { background: transparent; color: var(--verde); border-color: var(--verde); }
 
 /* ---------- CONFIRMACIÓN (frame "6": 1080 × 552) ---------- */
-.confirmar { padding: clamp(3rem, 12.448vw, 134.44px) 1rem clamp(1.5rem, 5vw, 54px); }
+.confirmar { padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(0rem, 0vw, 0px); }
 .confirmar__titulo {
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
@@ -338,7 +338,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 
 /* ---------- DRESS CODE ---------- */
-.dresscode { padding: clamp(1.5rem, 5vw, 54px) 1rem clamp(1.5rem, 5vw, 54px); }
+.dresscode { padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(2.5rem, 8.425vw, 91px); }
 .dresscode__titulo {
   margin-top: clamp(1rem, 2.772vw, 29.94px);
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
@@ -346,9 +346,21 @@ h1, h2, p { margin: 0; font-weight: 400; }
 }
 .dresscode__texto { margin-top: clamp(1rem, 2.772vw, 29.94px); }
 
+/* ---------- CANCIONES ---------- */
+.canciones { padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(2.5rem, 8.425vw, 91px); }
+.canciones__titulo {
+  max-width: 12em;                               /* parte el título en 2 renglones */
+  font-family: var(--f-titulo); font-size: var(--fs-titulo);
+  line-height: 1.15; text-transform: uppercase;
+}
+.canciones__texto {
+  max-width: 13.25em;
+  margin-top: clamp(1rem, 2.685vw, 29px);
+}
+.canciones .btn { margin-top: clamp(1rem, 2.517vw, 27.2px); }
 
 /* ---------- INFO ÚTIL (frame "7": 1080 × 463) ---------- */
-.info { padding: clamp(1.5rem, 5vw, 54px) 1rem clamp(3rem, 11.442vw, 123.6px); }
+.info { padding: clamp(2.5rem, 8.425vw, 91px) 1rem clamp(2.5rem, 8.425vw, 91px); }
 .info__titulo {
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
