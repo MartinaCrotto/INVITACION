@@ -169,10 +169,12 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .ceremonia {
   padding: clamp(2.5rem, 16.39vw, 177px) 1rem;
 }
-.caja {                                  /* caja 721 × 776 */
-  display: flex; flex-direction: column; align-items: center;
-  width: min(max(66.8vw, 20rem), 721.4px);
-  padding: clamp(2rem, 9.035vw, 97.58px) 1rem clamp(2rem, 7.985vw, 86.24px);
+.caja {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(max(55vw, 20rem), 650px);
+  padding: clamp(2rem, 7vw, 75px) 0.25rem clamp(2rem, 6vw, 65px);
   background: var(--crema);
   border: 2px solid var(--verde);
 }
@@ -180,10 +182,10 @@ h1, h2, p { margin: 0; font-weight: 400; }
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
 }
-.caja__fecha { margin-top: clamp(1.5rem, 12.07vw, 130.34px); }
-.caja__hora  { margin-top: clamp(.75rem, 3.82vw, 41.29px); font-size: var(--fs-hora); line-height: 1; }
+.caja__fecha { margin-top: clamp(1rem, 6vw, 65px); }
+.caja__hora  { margin-top: clamp(1rem, 2.5vw, 27px); font-size: calc(var(--fs-hora) * 0.90); line-height: 1; }
 .caja__lugar { margin-top: clamp(0px, .515vw, 5.56px); max-width: 7.5em; text-wrap: balance; }
-.caja .btn   { margin-top: clamp(1.5rem, 13.34vw, 144px); }
+.caja .btn   { margin-top: clamp(1rem, 6vw, 65px); }
 
 
 /* ---------- BOTONES: variantes nuevas ---------- */
