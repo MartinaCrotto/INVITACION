@@ -195,6 +195,31 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 .caja .btn { margin-top: clamp(.75rem, 3.5vw, 35px); }
 
+/* Ceremonia en celular: marco igual al de los nombres y textos más grandes */
+@media (max-width: 640px) {
+  .ceremonia { padding: clamp(3rem, 10vw, 5rem) 14px; }   /* 14 px = mismo margen que el marco de arriba */
+  .caja {
+    width: 100%;
+    padding: clamp(2rem, 9vw, 3rem) 1rem clamp(2rem, 9vw, 3rem);
+  }
+  .caja__titulo { font-size: 1.7rem; }
+  .caja__datos .texto { font-size: 1.45rem; }
+  .caja .btn { font-size: 1.2rem; }
+}
+
+/* ---------- NOSOTROS ---------- */
+.nosotros { padding: 0 1rem clamp(3rem, 8.425vw, 91px); }
+.nosotros__titulo {
+  font-family: var(--f-titulo); font-size: var(--fs-titulo);
+  line-height: 1; text-transform: uppercase;
+}
+.nosotros__foto {
+  display: block;
+  width: min(max(55vw, 20rem), 650px);      
+  height: auto;
+  margin-top: clamp(1.25rem, 3.5vw, 35px);
+}
+
 
 /* ---------- BOTONES: variantes nuevas ---------- */
 .btn--ancho       { min-width: clamp(11rem, 24.1vw, 260.2px); }    /* 260 px */

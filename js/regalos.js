@@ -17,7 +17,7 @@ const REGALOS = [
   { nombre: 'Juego de vajilla',   precio: '$300.000',  imagen:'assets/vajilla.png'},
   { nombre: 'Sillas comedor',       precio:'$330.000', imagen:'assets/comedor.png'},
   { nombre: 'Aspiradora robot',       precio:'$350.000', imagen:'assets/aspiradora.png'},
-  { nombre: 'Juego de sillones de jardín',   precio: '$430.000',  imagen:'assets/setexterior.png'},
+  { nombre: 'Juego sillones de jardín',   precio: '$430.000',  imagen:'assets/setexterior.png'},
   { nombre: 'Mesa ratona',        precio: '$500.000', imagen:'assets/ratona.png'},
   { nombre: 'Mesa de exterior',   precio: '$600.000',  imagen:'assets/exterior.png'},
   { nombre: 'Parrilla portátil',   precio: '$917.000',  imagen:'assets/parrilla2.png'},
