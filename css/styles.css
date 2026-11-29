@@ -493,18 +493,16 @@ button.regalo:focus-visible { outline: 2px solid var(--crema); outline-offset: 3
   }
 }
 
-/* ---------- CELULAR: Ceremonia y Nosotros juntas, sin estirarse ---------- */
+/* ---------- CELULAR: las secciones fluyen, sin estirarse a pantalla completa ---------- */
 @media (max-width: 640px) {
-  .pantalla:has(> .ceremonia),
-  .pantalla:has(> .nosotros) { min-height: 0; }    /* ya no obligan a ocupar la pantalla entera */
+  .pantalla { min-height: 0; }
+  .pantalla > .seccion { flex: 0 0 auto; }
 
   .pantalla > .ceremonia {
-    flex: 0 0 auto;
     padding-top: 2.5rem;
     padding-bottom: 1.5rem;
   }
   .pantalla > .nosotros {
-    flex: 0 0 auto;
     padding-top: 1.5rem;
     padding-bottom: 2.5rem;
   }
