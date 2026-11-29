@@ -53,7 +53,13 @@
 
     // Si nadie toca nada, se abre sola después de este tiempo
     const DELAY = 5000;              // milisegundos: 5000 = 5 segundos
-    setTimeout(abrir, DELAY);
+    let timerAuto = null;
+    const armar = () => { if (!abierta && !timerAuto) timerAuto = setTimeout(abrir, DELAY); };
+
+    if (document.visibilityState === 'visible') armar();
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') armar();
+    });
   });
 })();
 
