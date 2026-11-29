@@ -446,29 +446,22 @@ button.regalo:focus-visible { outline: 2px solid var(--crema); outline-offset: 3
   font-weight: 600;
 }
 
-/* ---------- PANTALLAS: agrupan secciones en una pantalla ---------- */
+/* ---------- PANTALLAS: agrupan secciones ---------- */
 :root {
   --pad-seccion: clamp(2.5rem, 7vw, 5rem);       /* el mismo espacio para TODAS las secciones */
 }
 
 .pantalla {
   display: flex; flex-direction: column;
-  min-height: 100vh;                              /* respaldo para navegadores viejos */
-  min-height: 100svh;
 }
 .pantalla > .seccion {
-  flex: 1 1 auto;
-  justify-content: center;
+  flex: 0 0 auto;                                 /* nada se estira */
 }
 
-/* Espacio arriba y abajo igual en todas (Ceremonia y Nosotros incluidas) */
+/* Espacio arriba y abajo igual en todas */
 .pantalla > .seccion:where(:not(.cuenta, .cierre)) {
   padding-block: var(--pad-seccion);
 }
-
-/* Franjas que no crecen */
-.pantalla > .cuenta,
-.pantalla > .cierre { flex: 0 0 auto; }
 
 /* Secciones seguidas con el mismo fondo crema: cada una pone la mitad del espacio
    entre ellas, así no se suma el doble */
@@ -484,10 +477,4 @@ button.regalo:focus-visible { outline: 2px solid var(--crema); outline-offset: 3
     max-width: min(100%, 650px);
     max-height: calc(100svh - 14rem);
   }
-}
-
-/* Celular: las secciones fluyen, sin estirarse a pantalla completa */
-@media (max-width: 640px) {
-  .pantalla { min-height: 0; }
-  .pantalla > .seccion { flex: 0 0 auto; }
 }
