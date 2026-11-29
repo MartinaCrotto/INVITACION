@@ -20,6 +20,8 @@
     --fs-hora: clamp(2.6rem, 6.5vw, 4.375rem);  /* 70 px */
     --fs-cuenta: clamp(1rem, 2.4vw, 1.625rem);  /* 26 px */
 
+  --ancho-movil: min(20rem, 100%);
+
   /* Textura de papel*/
   --textura: url("../assets/textura.png");
 }
@@ -199,7 +201,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 @media (max-width: 640px) {
   .ceremonia { padding: clamp(3rem, 10vw, 5rem) 14px; }   /* 14 px = mismo margen que el marco de arriba */
   .caja {
-    width: min(20rem, 100%);
+    width: var(--ancho-movil);
     padding: clamp(2rem, 9vw, 3rem) 1rem clamp(2rem, 9vw, 3rem);
   }
   .caja__datos .texto { font-size: 1.2rem; } 
@@ -222,7 +224,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 @media (max-width: 640px) {
   .nosotros { padding: 0 14px clamp(3rem, 10vw, 5rem); }
-  .nosotros__foto { width: min(20rem, 100%); }
+  .nosotros__foto { width: var(--ancho-movil); }
 }
 
 
