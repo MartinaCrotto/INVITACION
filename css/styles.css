@@ -448,8 +448,7 @@ button.regalo:focus-visible { outline: 2px solid var(--crema); outline-offset: 3
 
 /* ---------- PANTALLAS: agrupan secciones en una pantalla ---------- */
 :root {
-  --pad-seccion: clamp(2.5rem, 7vw, 5rem);       /* espacio igual para todas las secciones */
-  --pad-destacado: clamp(4rem, 12vw, 9rem);      /* más aire para Ceremonia */
+  --pad-seccion: clamp(2.5rem, 7vw, 5rem);       /* el mismo espacio para TODAS las secciones */
 }
 
 .pantalla {
@@ -462,8 +461,8 @@ button.regalo:focus-visible { outline: 2px solid var(--crema); outline-offset: 3
   justify-content: center;
 }
 
-/* Mismo espacio arriba y abajo en todas las secciones comunes */
-.pantalla > .seccion:where(:not(.cuenta, .cierre, .ceremonia)) {
+/* Espacio arriba y abajo igual en todas (Ceremonia y Nosotros incluidas) */
+.pantalla > .seccion:where(:not(.cuenta, .cierre)) {
   padding-block: var(--pad-seccion);
 }
 
@@ -471,39 +470,24 @@ button.regalo:focus-visible { outline: 2px solid var(--crema); outline-offset: 3
 .pantalla > .cuenta,
 .pantalla > .cierre { flex: 0 0 auto; }
 
-/* 1) Ceremonia destaca arriba, pero abajo se acorta el espacio hacia Nosotros */
-.pantalla > .ceremonia {
-  padding-top: var(--pad-destacado);
-  padding-bottom: calc(var(--pad-destacado) * .5);
-}
-.pantalla > .nosotros {
-  padding-top: calc(var(--pad-seccion) * .5);
-}
+/* Secciones seguidas con el mismo fondo crema: cada una pone la mitad del espacio
+   entre ellas, así no se suma el doble */
+.pantalla > .ceremonia  { padding-bottom: calc(var(--pad-seccion) * .5); }
+.pantalla > .nosotros   { padding-top:    calc(var(--pad-seccion) * .5); }
+.pantalla > .dresscode  { padding-bottom: calc(var(--pad-seccion) * .5); }
+.pantalla > .confirmar  { padding-top:    calc(var(--pad-seccion) * .5); }
 
-/* 3) Confirmación y Dress code (mismo fondo): cada una pone la mitad del espacio */
-.pantalla > .confirmar { padding-bottom: calc(var(--pad-seccion) * .5); }
-.pantalla > .dresscode { padding-top: calc(var(--pad-seccion) * .5); }
-
-/* 2) Foto en compu: nunca más alta que la pantalla (el celular no cambia) */
+/* Foto en compu: nunca más alta que la pantalla (el celular no cambia) */
 @media (min-width: 641px) {
   .nosotros__foto {
     width: auto;
     max-width: min(100%, 650px);
-    max-height: calc(100svh - 14rem);            /* 14rem = título + paddings de la sección */
+    max-height: calc(100svh - 14rem);
   }
 }
 
-/* ---------- CELULAR: las secciones fluyen, sin estirarse a pantalla completa ---------- */
+/* Celular: las secciones fluyen, sin estirarse a pantalla completa */
 @media (max-width: 640px) {
   .pantalla { min-height: 0; }
   .pantalla > .seccion { flex: 0 0 auto; }
-
-  .pantalla > .ceremonia {
-    padding-top: 2.5rem;
-    padding-bottom: 1.5rem;
-  }
-  .pantalla > .nosotros {
-    padding-top: 1.5rem;
-    padding-bottom: 2.5rem;
-  }
 }
