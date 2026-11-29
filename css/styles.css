@@ -80,7 +80,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 /* Pantalla principal + espacio extra debajo del marco */
 .inicio {
   background: var(--crema);
-  padding-bottom: clamp(2rem, 11.1vw, 120px);   /* ← este es el "aire": subilo o bajalo a gusto */
+  padding-bottom: 0;
 }
 
 /* Marco: 39,7 px del borde en el Figma */
@@ -169,9 +169,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 /* ---------- CEREMONIA & FIESTA (frame "4": 1080 × 1130) ---------- */
 .ceremonia {
-  min-height: 100svh;                      /* ocupa casi una pantalla completa */
-  justify-content: center;                 /* la caja queda centrada en vertical */
-  padding: clamp(5rem, 10vw, 150px) 1rem;  /* aire mínimo si la pantalla es muy baja */
+  padding: 0 1rem;
 }
 
 .caja {
@@ -446,4 +444,51 @@ button.regalo:focus-visible { outline: 2px solid var(--crema); outline-offset: 3
   margin-top: clamp(.75rem, 1.5vw, 1rem);
   font-size: var(--fs-cuenta);
   font-weight: 600;
+}
+
+/* ---------- PANTALLAS: agrupan secciones en una pantalla ---------- */
+:root {
+  --pad-seccion: clamp(2.5rem, 7vw, 5rem);       /* espacio igual para todas las secciones */
+  --pad-destacado: clamp(4rem, 12vw, 9rem);      /* más aire para Ceremonia */
+}
+
+.pantalla {
+  display: flex; flex-direction: column;
+  min-height: 100vh;                              /* respaldo para navegadores viejos */
+  min-height: 100svh;
+}
+.pantalla > .seccion {
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
+/* Mismo espacio arriba y abajo en todas las secciones comunes */
+.pantalla > .seccion:where(:not(.cuenta, .cierre, .ceremonia)) {
+  padding-block: var(--pad-seccion);
+}
+
+/* Franjas que no crecen */
+.pantalla > .cuenta,
+.pantalla > .cierre { flex: 0 0 auto; }
+
+/* 1) Ceremonia destaca arriba, pero abajo se acorta el espacio hacia Nosotros */
+.pantalla > .ceremonia {
+  padding-top: var(--pad-destacado);
+  padding-bottom: calc(var(--pad-destacado) * .5);
+}
+.pantalla > .nosotros {
+  padding-top: calc(var(--pad-seccion) * .5);
+}
+
+/* 3) Confirmación y Dress code (mismo fondo): cada una pone la mitad del espacio */
+.pantalla > .confirmar { padding-bottom: calc(var(--pad-seccion) * .5); }
+.pantalla > .dresscode { padding-top: calc(var(--pad-seccion) * .5); }
+
+/* 2) Foto en compu: nunca más alta que la pantalla (el celular no cambia) */
+@media (min-width: 641px) {
+  .nosotros__foto {
+    width: auto;
+    max-width: min(100%, 650px);
+    max-height: calc(100svh - 14rem);            /* 14rem = título + paddings de la sección */
+  }
 }

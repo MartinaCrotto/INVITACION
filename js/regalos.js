@@ -1,9 +1,3 @@
-/* ==========================================================
-   LISTA DE REGALOS · acá se agregan, sacan o editan.
-   imagen: ruta a la foto, ej. 'assets/regalos/cafetera.jpg' (si queda vacía, se ve el marco vacío)
-   url (opcional): si lo ponés, la tarjeta se vuelve un link
-   Los de abajo son de ejemplo.
-   ========================================================== */
 const REGALOS = [
   { nombre: 'Almohadones',       precio:'$80.000', imagen:'assets/almohadones.png'},
   { nombre: 'Máquina de soda',   precio: '$106.000',  imagen:'assets/soda.png'},

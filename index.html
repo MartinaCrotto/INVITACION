@@ -27,8 +27,9 @@
     <img class="isologo" src="assets/isologo-bf.png" alt="Isologo de Feli y Bauti" onerror="this.remove()">
   </section>
 
-  <main>
-          <!-- Pantalla principal + aire con textura debajo del marco -->
+
+   <main>
+    <!-- PANTALLA 1: nombres -->
     <div class="inicio con-textura">
       <header class="hero">
         <p class="hero__nos">Nos casamos</p>
@@ -41,80 +42,82 @@
       </header>
     </div>
 
-    <!-- Cuenta regresiva: la fecha se cambia en data-fecha -->
-    <section class="seccion seccion--verde cuenta" data-fecha="2027-02-07T19:00:00-03:00" aria-label="Cuenta regresiva">
-      <h2 class="cuenta__titulo" id="cuenta-titulo">Faltan</h2>
-      <div class="cuenta__fila">
-        <div class="cuenta__item"><span class="cuenta__num" id="cd-dias">150</span><span class="cuenta__label" id="cd-dias-label">Días</span></div>
-        <div class="cuenta__item"><span class="cuenta__num" id="cd-horas">10</span><span class="cuenta__label" id="cd-horas-label">Horas</span></div>
-        <div class="cuenta__item"><span class="cuenta__num" id="cd-minutos">05</span><span class="cuenta__label" id="cd-minutos-label">Minutos</span></div>
-      </div>
-    </section>
-    
-    <!-- Ceremonia & Fiesta -->
-    <section class="seccion seccion--crema con-textura ceremonia" id="ceremonia">
-      <div class="caja">
-        <h2 class="caja__titulo">Ceremonia &amp; Fiesta</h2>
-        <div class="caja__datos">
-          <p class="texto">Domingo 7 de Febrero de 2027</p>
-          <p class="texto">19.00 hs</p>
-          <p class="texto">Trenque Lauquen Polo Club</p>
+    <!-- PANTALLA 2: cuenta regresiva + ceremonia -->
+    <div class="pantalla">
+      <section class="seccion seccion--verde cuenta" data-fecha="2027-02-07T19:00:00-03:00" aria-label="Cuenta regresiva">
+        <h2 class="cuenta__titulo" id="cuenta-titulo">Faltan</h2>
+        <div class="cuenta__fila">
+          <div class="cuenta__item"><span class="cuenta__num" id="cd-dias">150</span><span class="cuenta__label" id="cd-dias-label">Días</span></div>
+          <div class="cuenta__item"><span class="cuenta__num" id="cd-horas">10</span><span class="cuenta__label" id="cd-horas-label">Horas</span></div>
+          <div class="cuenta__item"><span class="cuenta__num" id="cd-minutos">05</span><span class="cuenta__label" id="cd-minutos-label">Minutos</span></div>
         </div>
-        <a class="btn btn--verde" href="https://maps.app.goo.gl/pFhRUeLJ22q7yeFR6" target="_blank" rel="noopener">Cómo llegar</a>
-      </div>
-    </section>
+      </section>
 
-    <!-- Nosotros -->
-    <section class="seccion seccion--crema con-textura nosotros" id="nosotros">
-      <h2 class="nosotros__titulo">Nosotros</h2>
-      <img class="nosotros__foto" src="assets/felibauti.jpeg" alt="Felicitas y Bautista" loading="lazy">
-    </section>
+      <section class="seccion seccion--crema con-textura ceremonia" id="ceremonia">
+        <div class="caja">
+          <h2 class="caja__titulo">Ceremonia &amp; Fiesta</h2>
+          <div class="caja__datos">
+            <p class="texto">Domingo 7 de Febrero de 2027</p>
+            <p class="texto">19.00 hs</p>
+            <p class="texto">Trenque Lauquen Polo Club</p>
+          </div>
+          <a class="btn btn--verde" href="https://maps.app.goo.gl/pFhRUeLJ22q7yeFR6" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </section>
+    </div>
 
-    <!-- Regalos -->
-    <section class="seccion seccion--verde regalos" id="regalos">
-      <h2 class="regalos__titulo">Regalos</h2>
-      <p class="texto regalos__texto">Si querés hacernos un regalo te dejamos la información acá</p>
-      <div class="regalos__botones">
-        <button type="button" class="btn btn--ancho btn--crema" data-abrir-banco>Datos bancarios</button>
-        <a class="btn btn--ancho btn--borde-crema" href="#lista-regalos">Lista de regalos</a>
-      </div>
-    </section>
+    <!-- PANTALLA 3: nosotros + dress code -->
+    <div class="pantalla">
+      <section class="seccion seccion--crema con-textura nosotros" id="nosotros">
+        <h2 class="nosotros__titulo">Nosotros</h2>
+        <img class="nosotros__foto" src="assets/felibauti.jpeg" alt="Felicitas y Bautista" loading="lazy">
+      </section>
+    </div>
 
-    <!-- Dress code -->
-    <section class="seccion seccion--crema dresscode" id="dresscode">
-      <h2 class="dresscode__titulo">Dress code</h2>
-      <p class="texto dresscode__texto">Formal, elegante</p>
-    </section>
+    <!-- PANTALLA 4: regalos + confirmación -->
+    <div class="pantalla">
+      <section class="seccion seccion--verde regalos" id="regalos">
+        <h2 class="regalos__titulo">Regalos</h2>
+        <p class="texto regalos__texto">Si querés hacernos un regalo te dejamos la información acá</p>
+        <div class="regalos__botones">
+          <button type="button" class="btn btn--ancho btn--crema" data-abrir-banco>Datos bancarios</button>
+          <a class="btn btn--ancho btn--borde-crema" href="#lista-regalos">Lista de regalos</a>
+        </div>
+      </section>
 
-    <!-- Confirmación de asistencia -->
-    <section class="seccion seccion--crema confirmar" id="confirmar">
-      <h2 class="confirmar__titulo">Confirmación de asistencia</h2>
-      <p class="texto confirmar__texto">Esperamos que seas parte de esta celebración <br> ¡Confirmanos tu asistencia!</p>
-      <a class="btn btn--verde btn--largo" href="https://forms.gle/SYbCJ2xkGTk3dBX26" target="_blank" rel="noopener">Confirmar asistencia</a>
-    </section>
+      <section class="seccion seccion--crema confirmar" id="confirmar">
+        <h2 class="confirmar__titulo">Confirmación de asistencia</h2>
+        <p class="texto confirmar__texto">Esperamos que seas parte de esta celebración <br> ¡Confirmanos tu asistencia!</p>
+        <a class="btn btn--verde btn--largo" href="https://forms.gle/SYbCJ2xkGTk3dBX26" target="_blank" rel="noopener">Confirmar asistencia</a>
+      </section>
 
-    <!-- Canciones -->
-    <section class="seccion seccion--verde canciones" id="canciones">
-      <h2 class="canciones__titulo">¿Qué canciones no pueden faltar?</h2>
-      <p class="texto canciones__texto">Ayudanos sugiriendo canciones para que suenen en la fiesta</p>
-      <a class="btn btn--crema btn--ancho" href="https://docs.google.com/forms/d/e/1FAIpQLSfVubXYLV-1jZE7lGbPikbXdyEM-HCaawgR4iMzPEjpfSEapA/viewform?usp=sharing&ouid=116573890776394817166" target="_blank" rel="noopener">Sugerir canción</a>
-    </section>
+      <section class="seccion seccion--crema dresscode" id="dresscode">
+        <h2 class="dresscode__titulo">Dress code</h2>
+        <p class="texto dresscode__texto">Formal, elegante</p>
+      </section>
+    </div>
 
-    <!-- Info útil -->
-    <section class="seccion seccion--crema info" id="info">
-      <h2 class="info__titulo">Info útil</h2>
-      <p class="texto info__texto">Si necesitas un lugar donde quedarte<br>te dejamos sugerencias de alojamientos</p>
-      <a class="btn btn--borde-verde btn--ancho" href="https://drive.google.com/file/d/1snsI1dzFww8aPcusM8cBA_jADBeA6oLz/view?usp=drive_link" target="_blank" rel="noopener">Ver hospedajes</a>
-    </section>
+    <!-- PANTALLA 5: canciones + info útil + cierre -->
+    <div class="pantalla">
+      <section class="seccion seccion--verde canciones" id="canciones">
+        <h2 class="canciones__titulo">¿Qué canciones no pueden faltar?</h2>
+        <p class="texto canciones__texto">Ayudanos sugiriendo canciones para que suenen en la fiesta</p>
+        <a class="btn btn--crema btn--ancho" href="https://docs.google.com/forms/d/e/1FAIpQLSfVubXYLV-1jZE7lGbPikbXdyEM-HCaawgR4iMzPEjpfSEapA/viewform?usp=sharing&ouid=116573890776394817166" target="_blank" rel="noopener">Sugerir canción</a>
+      </section>
 
-    <!-- Cierre -->
-    <footer class="seccion seccion--verde cierre">
-      <p class="cierre__gracias">¡Gracias por acompañarnos en este día tan importante!</p>
-      <p class="cierre__marca">Feli<span class="cierre__amp">&amp;</span>Bauti</p>
-    </footer>
+      <section class="seccion seccion--crema info" id="info">
+        <h2 class="info__titulo">Info útil</h2>
+        <p class="texto info__texto">Si necesitas un lugar donde quedarte<br>te dejamos sugerencias de alojamientos</p>
+        <a class="btn btn--borde-verde btn--ancho" href="https://drive.google.com/file/d/1snsI1dzFww8aPcusM8cBA_jADBeA6oLz/view?usp=drive_link" target="_blank" rel="noopener">Ver hospedajes</a>
+      </section>
 
-
+      <footer class="seccion seccion--verde cierre">
+        <p class="cierre__gracias">¡Gracias por acompañarnos en este día tan importante!</p>
+        <p class="cierre__marca">Feli<span class="cierre__amp">&amp;</span>Bauti</p>
+      </footer>
+    </div>
   </main>
+
 
   <!-- Pantalla: lista de regalos (#lista-regalos) -->
   <section class="seccion seccion--verde lista" id="vista-regalos" hidden aria-label="Lista de regalos">
