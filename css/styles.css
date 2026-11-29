@@ -102,7 +102,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
   text-transform: uppercase;
 }
 
-.hero__nos    { top: 15%; font-size: max(1rem, calc(var(--fs-principal) * .2857)); }  /* 40 */
+.hero__nos    { top: 15%; font-size: max(1.3rem, calc(var(--fs-principal) * .34)); }
 .nombre       { font-size: var(--fs-principal); }                                          /* 140 */
 .nombre--novia{ top: 41.615%; }
 .amp { top: 49.81%; font: 500 calc(var(--fs-principal) * .4) / 1 var(--f-texto); }
@@ -199,7 +199,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 @media (max-width: 640px) {
   .ceremonia { padding: clamp(3rem, 10vw, 5rem) 14px; }   /* 14 px = mismo margen que el marco de arriba */
   .caja {
-    width: 100%;
+    width: min(20rem, 100%);
     padding: clamp(2rem, 9vw, 3rem) 1rem clamp(2rem, 9vw, 3rem);
   }
   .caja__datos .texto { font-size: 1.2rem; } 
