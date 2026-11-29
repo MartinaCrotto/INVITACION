@@ -381,7 +381,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 
 /* ---------- DRESS CODE ---------- */
-.dresscode { padding: clamp(2.5rem, 6vw, 65px) 1rem clamp(3rem, 8.425vw, 91px); }
+.dresscode { padding: clamp(2.5rem, 6vw, 65px) 1rem; }
 .dresscode__titulo {
   font-family: var(--f-titulo); font-size: var(--fs-titulo);
   line-height: 1; text-transform: uppercase;
