@@ -169,8 +169,11 @@ h1, h2, p { margin: 0; font-weight: 400; }
 
 /* ---------- CEREMONIA & FIESTA (frame "4": 1080 × 1130) ---------- */
 .ceremonia {
-  padding: clamp(5rem, 10vw, 150px) 1rem;
+  min-height: 100svh;                      /* ocupa casi una pantalla completa */
+  justify-content: center;                 /* la caja queda centrada en vertical */
+  padding: clamp(5rem, 10vw, 150px) 1rem;  /* aire mínimo si la pantalla es muy baja */
 }
+
 .caja {
   display: flex;
   flex-direction: column;
