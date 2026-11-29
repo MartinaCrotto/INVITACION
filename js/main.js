@@ -50,6 +50,10 @@
     document.addEventListener('touchmove', alDeslizar, { passive: true });
     document.addEventListener('keydown', alTecla);
     portada.addEventListener('click', abrir);
+
+    // Si nadie toca nada, se abre sola después de este tiempo
+    const DELAY = 5000;              // milisegundos: 5000 = 5 segundos
+    setTimeout(abrir, DELAY);
   });
 })();
 

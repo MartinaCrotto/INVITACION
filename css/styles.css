@@ -202,9 +202,9 @@ h1, h2, p { margin: 0; font-weight: 400; }
     width: 100%;
     padding: clamp(2rem, 9vw, 3rem) 1rem clamp(2rem, 9vw, 3rem);
   }
-  .caja__titulo { font-size: 1.7rem; }
-  .caja__datos .texto { font-size: 1.45rem; }
-  .caja .btn { font-size: 1.2rem; }
+  .caja__titulo { font-size: 1.8rem; }          /* antes 1.7rem */
+  .caja__datos .texto { font-size: 1.65rem; }   /* antes 1.45rem */
+  .caja .btn { font-size: 1.3rem; }             /* antes 1.2rem */
 }
 
 /* ---------- NOSOTROS ---------- */
@@ -215,9 +215,15 @@ h1, h2, p { margin: 0; font-weight: 400; }
 }
 .nosotros__foto {
   display: block;
-  width: min(max(55vw, 20rem), 650px);      
+  width: min(max(55vw, 20rem), 650px);
+  max-width: 100%;                      /* ← nuevo: nunca se sale de la pantalla */
   height: auto;
   margin-top: clamp(1.25rem, 3.5vw, 35px);
+}
+
+@media (max-width: 640px) {
+  .nosotros { padding: 0 14px clamp(3rem, 10vw, 5rem); }
+  .nosotros__foto { width: min(20rem, 100%); }
 }
 
 
