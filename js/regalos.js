@@ -7,7 +7,7 @@ const REGALOS = [
   { nombre: 'Cafetera',       precio:'$193.000', imagen:'assets/cafetera.png'},
   { nombre: 'Horno eléctrico',   precio: '$230.000',  imagen:'assets/hornito.png'},
   { nombre: 'Juego de copas',     precio: '$250.000',  imagen:'assets/copas2.png'},
-  { nombre: 'Noche de bodas',       precio: '$250.000',  imagen:'assets/noche.png'},
+  { nombre: 'Noche de bodas',       precio: '$275.000',  imagen:'assets/noche.png'},
   { nombre: 'Juego de vajilla',   precio: '$300.000',  imagen:'assets/vajilla.png'},
   { nombre: 'Sillas comedor',       precio:'$330.000', imagen:'assets/comedor.png'},
   { nombre: 'Aspiradora robot',       precio:'$350.000', imagen:'assets/aspiradora.png'},
